@@ -1,0 +1,6 @@
+{
+  "name": "Quản Lý Cho Vay",
+  "description": "Hệ thống quản lý cho vay tiền cá nhân, tự động tính lãi theo tháng, theo dõi lịch sử thanh toán và nhắc nhở ngày đến hạn thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
